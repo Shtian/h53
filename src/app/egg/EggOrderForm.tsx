@@ -104,7 +104,9 @@ export function EggOrderForm({ onAdd }: Props) {
                 >
                   <div
                     className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border-2 ${
-                      isChecked ? "border-sky-400 bg-sky-400" : "border-slate-500"
+                      isChecked
+                        ? "border-sky-400 bg-sky-400"
+                        : "border-slate-500"
                     }`}
                   >
                     {isChecked && (
@@ -114,7 +116,10 @@ export function EggOrderForm({ onAdd }: Props) {
                         viewBox="0 0 24 24"
                         stroke="currentColor"
                         strokeWidth={3}
+                        role="img"
+                        aria-label="Selected"
                       >
+                        <title>Selected</title>
                         <path
                           strokeLinecap="round"
                           strokeLinejoin="round"
